@@ -1,24 +1,23 @@
 * {
-    font-family: 'Roboto', sans-serif;
-    box-sizing: border-box;
-}
-
-body {
-    background-color: #f6f8fc;
+  font-family: "Roboto", sans-serif;
+  box-sizing: border-box;
 }
 
 .content {
-    width: 100vw;
-    height: 100vh;
     padding: 1rem;
-    background-color: #fff;
 }
 
-@media screen and (min-width: 992px) {
+@media screen and (min-width: 922px) {
     .content {
-        max-width: 992px;
-        height: auto;
-        margin: 1rem auto;
-        border-radius: 1rem;
+        max-width: 920px;
+        margin: 0 auto;
     }
-}
+}   
+
+@media screen and (max-width: 920px) {
+    .content {
+        max-width: 910px;
+        min-width: 300px;
+        margin: 0 auto;
+    }
+}   
